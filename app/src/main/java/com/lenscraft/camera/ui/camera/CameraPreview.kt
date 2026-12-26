@@ -518,7 +518,7 @@ fun CameraPreview(
                     if (!scaledDuringGesture && event.action == MotionEvent.ACTION_UP) {
                         val cam = boundCamera
                         if (cam != null) {
-                            val point = view.meteringPointFactory.createPoint(event.x, event.y)
+                            val point = previewView.meteringPointFactory.createPoint(event.x, event.y)
                             val action = FocusMeteringAction.Builder(
                                 point,
                                 FocusMeteringAction.FLAG_AF or FocusMeteringAction.FLAG_AE
